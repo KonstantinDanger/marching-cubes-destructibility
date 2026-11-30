@@ -12,6 +12,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 490e4abd964e0e041a695a31404723cf, type: 3}
   m_Name: New Camera Config
   m_EditorClassIdentifier: 
-  <MinRotationAngle>k__BackingField: -90
-  <MaxRotationAngle>k__BackingField: 90
+  <MinRotationAngle>k__BackingField: -89
+  <MaxRotationAngle>k__BackingField: 89
   <RotationSpeed>k__BackingField: 30

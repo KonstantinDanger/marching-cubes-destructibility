@@ -37,7 +37,6 @@ Transform:
   - {fileID: 3531212915989038762}
   - {fileID: 6736185834150843214}
   - {fileID: 2605823804106901273}
-  - {fileID: 3980202550651376683}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &6694192928256005443
@@ -53,8 +52,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   _playerCamera: {fileID: 5932603678921208894}
-  _directionPivot: {fileID: 3980202550651376683}
+  _directionPivot: {fileID: 3531212915989038762}
   _config: {fileID: 11400000, guid: 7e977b5329d3f69429c7c99caeb12f85, type: 2}
+  _movement: {fileID: 8367214051474583292}
   <MovementConfig>k__BackingField: {fileID: 11400000, guid: c95dce43d9fd73641987de9010ed5fad, type: 2}
   <JumpConfig>k__BackingField: {fileID: 11400000, guid: 9468f7b1db97cdc4aaa4e8f94accb6d5, type: 2}
   <GravityConfig>k__BackingField: {fileID: 11400000, guid: cb92f56c133075b479f331516d29a235, type: 2}
@@ -305,37 +305,6 @@ MonoBehaviour:
     m_MipBias: 0
     m_VarianceClampScale: 0.9
     m_ContrastAdaptiveSharpening: 0
---- !u!1 &4273280162400876557
-GameObject:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  serializedVersion: 6
-  m_Component:
-  - component: {fileID: 3980202550651376683}
-  m_Layer: 6
-  m_Name: Pivot
-  m_TagString: Untagged
-  m_Icon: {fileID: 0}
-  m_NavMeshLayer: 0
-  m_StaticEditorFlags: 0
-  m_IsActive: 1
---- !u!4 &3980202550651376683
-Transform:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 4273280162400876557}
-  serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
-  m_ConstrainProportionsScale: 0
-  m_Children: []
-  m_Father: {fileID: 3561890104792651642}
-  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &5915641300597087760
 GameObject:
   m_ObjectHideFlags: 0
@@ -412,7 +381,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9bdbe9d086d353d41b085274d0cba02c, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  _holdUpdateTime: 0.1
+  _holdUpdateTime: 1
   _brushRange: 1
   _loweringStrength: 1
   _raisingStrength: 1

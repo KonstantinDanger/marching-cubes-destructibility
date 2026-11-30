@@ -707,6 +707,18 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 8367214051474583292, guid: 30862b904e3d51448a97b377ce9e620b, type: 3}
+      propertyPath: _groundedSnapForce
+      value: 2
+      objectReference: {fileID: 0}
+    - target: {fileID: 8712881213668945857, guid: 30862b904e3d51448a97b377ce9e620b, type: 3}
+      propertyPath: m_SkinWidth
+      value: 0.0001
+      objectReference: {fileID: 0}
+    - target: {fileID: 8712881213668945857, guid: 30862b904e3d51448a97b377ce9e620b, type: 3}
+      propertyPath: m_SlopeLimit
+      value: 55
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

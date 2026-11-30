@@ -12,8 +12,8 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 7acd36d296d02654a9bfad1bb1062538, type: 3}
   m_Name: New Movement Config
   m_EditorClassIdentifier: 
-  <WalkSpeed>k__BackingField: 80
-  <SprintSpeed>k__BackingField: 3.2
+  <WalkSpeed>k__BackingField: 7
+  <SprintSpeed>k__BackingField: 9
   <MovementSmoothness>k__BackingField: 0.03
-  <AirMovementAcceleration>k__BackingField: 2
-  <SpeedChangeAcceleration>k__BackingField: 1
+  <AirMovementAcceleration>k__BackingField: 10
+  <SpeedChangeAcceleration>k__BackingField: 10

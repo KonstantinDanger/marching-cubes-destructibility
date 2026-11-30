@@ -64,20 +64,22 @@ namespace Entity.Components
 
             Vector3 verticalVelocity = new(0f, _verticalVelocity + _externalForce.y, 0f);
 
-            Vector3 slopeSlideDirection = GetSlopeSlideDirection(_surfaceChecker.SlopeHitInfo.normal, out float angleToNormal);
+            //Vector3 slopeSlideDirection = GetSlopeSlideDirection(_surfaceChecker.SlopeHitInfo.normal, out float angleToNormal);
 
-            float normalAngleMultiplier = 1f + Mathf.Clamp(angleToNormal, 0f, _controller.slopeLimit) / _controller.slopeLimit;
+            //float normalAngleMultiplier = 1f + Mathf.Clamp(angleToNormal, 0f, _controller.slopeLimit) / _controller.slopeLimit;
 
-            float slideSpeed = Mathf.Abs(gravity * _verticalVelocity * Velocity.magnitude * normalAngleMultiplier);
+            //float slideSpeed = Mathf.Abs(gravity * _verticalVelocity * Velocity.magnitude * normalAngleMultiplier);
 
-            _slopeSlideVelocity = slideSpeed * Time.deltaTime * slopeSlideDirection;
+            //_slopeSlideVelocity = IsGrounded ? slideSpeed * Time.deltaTime * slopeSlideDirection : Vector3.zero;
 
             _controller.Move((verticalVelocity + _slopeSlideVelocity) * Time.deltaTime);
+
+            //_slopeSlideVelocity = Vector3.Lerp(_slopeSlideVelocity, Vector3.zero, 0.03f);
         }
 
         private Vector3 GetSlopeSlideDirection(Vector3 surfaceNormal, out float angleToNormal)
         {
-            angleToNormal = Vector3.Angle(transform.up, surfaceNormal);
+            angleToNormal = Vector3.Angle(Vector3.up, surfaceNormal);
 
             if (!IsGrounded || surfaceNormal == Vector3.zero)
                 return Vector3.zero;
@@ -85,7 +87,7 @@ namespace Entity.Components
             if (angleToNormal < _controller.slopeLimit)
                 return Vector3.zero;
 
-            Vector3 slideSurface = Vector3.ProjectOnPlane(-transform.up, surfaceNormal);
+            Vector3 slideSurface = Vector3.ProjectOnPlane(Vector3.down, surfaceNormal);
 
             return slideSurface;
         }

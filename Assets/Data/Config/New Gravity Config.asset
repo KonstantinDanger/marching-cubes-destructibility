@@ -12,5 +12,5 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 42faad15cee578a4f86f5fb198d8a59c, type: 3}
   m_Name: New Gravity Config
   m_EditorClassIdentifier: 
-  <Gravity>k__BackingField: -9.81
+  <Gravity>k__BackingField: -24
   <MaxFallSpeed>k__BackingField: 20
