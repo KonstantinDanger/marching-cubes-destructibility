@@ -8,10 +8,10 @@ namespace Scripts.MarchingCubes
     {
         private float[,,] _densityMap;
         private List<Chunk3D> _chunks;
-        private MapSize3D _mapSize;
+        private IMapSize3D _mapSize;
         private MarchingCubesMeshGenerator _meshGenerator;
 
-        public void Initialize(float[,,] densityMap, List<Chunk3D> chunks, MapSize3D mapSize, MarchingCubesMeshGenerator meshGenerator)
+        public void Initialize(float[,,] densityMap, List<Chunk3D> chunks, IMapSize3D mapSize, MarchingCubesMeshGenerator meshGenerator)
         {
             _densityMap = densityMap;
             _chunks = chunks;
@@ -125,7 +125,7 @@ namespace Scripts.MarchingCubes
             return chunkIndex;
         }
 
-        private static bool OutOfBounds(MapSize3D mapSize, int x, int y, int z)
+        private static bool OutOfBounds(IMapSize3D mapSize, int x, int y, int z)
             => x < 0
             || y < 0
             || z < 0

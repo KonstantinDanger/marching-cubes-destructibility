@@ -5,14 +5,14 @@ namespace Scripts.MarchingCubes
 {
     public class MarchingCubesMeshGenerator
     {
-        private readonly MapSize3D _mapSize;
+        private readonly IMapSize3D _mapSize;
         private readonly Material _baseMaterial;
         private readonly List<Chunk3D> _chunks = new();
 
         private readonly static Vector3Int[] CachedCube = new Vector3Int[8];
         private readonly static int[] CachedIndices = new int[12];
 
-        public MarchingCubesMeshGenerator(MapSize3D mapSize, Material baseMaterial)
+        public MarchingCubesMeshGenerator(IMapSize3D mapSize, Material baseMaterial)
         {
             _mapSize = mapSize;
             _baseMaterial = baseMaterial;
@@ -72,7 +72,7 @@ namespace Scripts.MarchingCubes
             mesh.RecalculateNormals();
         }
 
-        private Chunk3D CreateChunk(float[,,] densityMap, MapSize3D mapSize, int startX, int startY, int startZ, ProceduralDensityTerrain terrain)
+        private Chunk3D CreateChunk(float[,,] densityMap, IMapSize3D mapSize, int startX, int startY, int startZ, ProceduralDensityTerrain terrain)
         {
             GameObject chunkObject = new($"Chunk at [{startX}, {startY}, {startZ}] | index: {_chunks.Count}");
             chunkObject.transform.parent = terrain.transform;

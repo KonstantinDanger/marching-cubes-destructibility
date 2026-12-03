@@ -2,7 +2,7 @@ using UnityEngine;
 using System;
 
 [CreateAssetMenu(menuName = "Map Size/MapSize_2D")]
-public class MapSize2D : ScriptableObject
+public class MapSize2D : ScriptableObject, IMapSize2D
 {
     [field: Header("World")]
     [field: SerializeField, Min(0f)] public int Width { get; private set; }

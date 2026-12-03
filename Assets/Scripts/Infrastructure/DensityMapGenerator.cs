@@ -1,15 +1,14 @@
 using Scripts.Noise;
-using UnityEngine;
 
 namespace Scripts.MarchingCubes
 {
     public class DensityMapGenerator
     {
-        private readonly MapSize3D _mapSize;
+        private readonly IMapSize3D _mapSize;
         private readonly Noise3D _noise;
         private readonly MapGenerationData _generationData;
 
-        public DensityMapGenerator(MapSize3D mapSize, Noise3D noise, MapGenerationData generationData)
+        public DensityMapGenerator(IMapSize3D mapSize, Noise3D noise, MapGenerationData generationData)
         {
             _mapSize = mapSize;
             _noise = noise;

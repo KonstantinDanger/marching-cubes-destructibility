@@ -15,7 +15,7 @@ MonoBehaviour:
   <Width>k__BackingField: 128
   <Depth>k__BackingField: 128
   <Height>k__BackingField: 128
-  <ChunkWidth>k__BackingField: 32
-  <ChunkDepth>k__BackingField: 32
-  <ChunkHeight>k__BackingField: 32
+  <ChunkWidth>k__BackingField: 16
+  <ChunkDepth>k__BackingField: 16
+  <ChunkHeight>k__BackingField: 16
   <IsoLevel>k__BackingField: 0.5
