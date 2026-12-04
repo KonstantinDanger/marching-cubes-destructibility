@@ -14,6 +14,6 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   <Width>k__BackingField: 32
   <Depth>k__BackingField: 32
-  <Height>k__BackingField: 8
-  <ChunkWidth>k__BackingField: 4
-  <ChunkDepth>k__BackingField: 4
+  <Height>k__BackingField: 4
+  <ChunkWidth>k__BackingField: 16
+  <ChunkDepth>k__BackingField: 16

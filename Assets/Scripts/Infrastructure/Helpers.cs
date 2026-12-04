@@ -4,6 +4,9 @@ namespace Assets.Scripts.Infrastructure
 {
     public static class Helpers
     {
+        private static Material _unlitMat;
+        private static Material UnlitMat => _unlitMat ??= new Material(Shader.Find("Unlit/Color"));
+        
         public static GameObject CreateDummyPointAt(Vector3 position, float size, Color color, Transform parent, string pointName = "Sample point")
         {
             GameObject go = GameObject.CreatePrimitive(PrimitiveType.Sphere);
@@ -17,6 +20,7 @@ namespace Assets.Scripts.Infrastructure
 
             if (go.TryGetComponent(out MeshRenderer renderer))
             {
+                //renderer.material = UnlitMat;
                 renderer.shadowCastingMode = UnityEngine.Rendering.ShadowCastingMode.Off;
                 renderer.receiveShadows = false;
                 SetTransparency(renderer.material, color.a < 1.0f);

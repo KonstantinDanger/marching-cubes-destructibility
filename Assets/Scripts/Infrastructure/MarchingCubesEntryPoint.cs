@@ -53,8 +53,8 @@ namespace Scripts.Infrastructure
                 position = new(x, y, z);
 
                 float density = densityMap[x, y, z];
-
-                color = new(density, density, density, 0.9f);
+                float val = density > _mapSize.IsoLevel ? 0 : 1;
+                color = new(val, val, val, 0.9f);
 
                 var go = Helpers.CreateDummyPointAt(position, 0.1f, color, _gridParent, $"Density point, [{density}]");
                 go.transform.parent = densityParentObject.transform;

@@ -48,8 +48,11 @@ namespace Scripts.Infrastructure
 
             _texture = GetHeightMapImage(heightMap);
 
-            _heightMapImage.material.mainTexture = _texture;
-            _heightMapImage.SetMaterialDirty();
+            if (_heightMapImage)
+            {
+                _heightMapImage.material.mainTexture = _texture;
+                _heightMapImage.SetMaterialDirty();
+            }
 
             SpawnDummyPointsForHeightMap(heightMap);
             meshGenerator.Generate(heightMap);
@@ -82,14 +85,14 @@ namespace Scripts.Infrastructure
 
         private Texture2D GetHeightMapImage(float[,] heightMap)
         {
-            Texture2D texture = new (heightMap.GetLength(0), heightMap.GetLength(1));
+            Texture2D texture = new(heightMap.GetLength(0), heightMap.GetLength(1));
 
             for (int x = 0; x < heightMap.GetLength(0); x++)
             {
                 for (int z = 0; z < heightMap.GetLength(1); z++)
                 {
-                    float y = heightMap[x,z] / (float)_mapSize.Height;
-                    Color color = new (y, y, y, 1f);
+                    float y = heightMap[x, z] / (float)_mapSize.Height;
+                    Color color = new(y, y, y, 1f);
                     texture.SetPixel(x, z, color);
                 }
             }
